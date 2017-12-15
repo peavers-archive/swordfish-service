@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Set the IP of a server/cluster to joint here
-CONSUL_SERVER_IP_ADDRESS="***REDACTED-IP***"
+CONSUL_SERVER_IP_ADDRESS=${SERVER_IP}
 
 # Gets the private ip of the server automatically
 PRIVATE_IP_ADDRESS=$(curl http://***REDACTED-IP***/latest/meta-data/local-ipv4)
