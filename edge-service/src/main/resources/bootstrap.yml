@@ -17,3 +17,5 @@ spring:
     consul:
       config:
         prefix: swordfish/master/production
+        host: ***REDACTED-IP***
+        port: 8500
