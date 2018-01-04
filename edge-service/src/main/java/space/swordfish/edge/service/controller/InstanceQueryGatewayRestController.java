@@ -50,4 +50,6 @@ public class InstanceQueryGatewayRestController {
         return restTemplate.exchange(SERVICE + "/{id}", HttpMethod.GET,
                 authenticationService.addAuthenticationHeader(), reference, id);
     }
+
+
 }
