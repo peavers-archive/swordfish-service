@@ -9,6 +9,4 @@ public interface UserRepository extends CrudRepository<User, String> {
 
     User findById(String id);
 
-    User findByAndAuth0Id(String auth0Id);
-
 }
